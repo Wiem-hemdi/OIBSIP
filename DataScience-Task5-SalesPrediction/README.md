@@ -35,6 +35,59 @@ The test set contains 20% of the observations. Models are evaluated using Mean A
 
 The degree-2 polynomial model is the best-performing model on the held-out test set. TV is the strongest predictor, Radio is the second most influential channel, and Newspaper contributes little predictive information. These findings should be validated on additional data before supporting major marketing decisions.
 
+## Output Results
+
+The notebook produced the following results:
+
+- Dataset: 200 rows, 4 columns, no missing values, and no duplicate rows
+- Train/test split: 160 training observations and 40 test observations
+- Best model: Polynomial Regression with degree 2
+- Example prediction: `14.473593601116836` in sales units
+
+### Feature Importance
+
+The Random Forest model ranked the advertising channels as follows:
+
+| Feature | Importance |
+|---|---:|
+| TV | 0.624729 |
+| Radio | 0.362129 |
+| Newspaper | 0.013142 |
+
+### Standardized Linear Coefficients
+
+After standardization, the linear model showed the relative influence of each channel:
+
+| Feature | Standardized coefficient |
+|---|---:|
+| TV | 3.764196 |
+| Radio | 2.792307 |
+| Newspaper | 0.055976 |
+
+The linear model intercept was `2.979`.
+
+## Visualizations
+
+### Correlation Heatmap
+
+![Correlation heatmap](images/correlation_heatmap.png)
+
+### Outlier Analysis
+
+![Outlier analysis](images/outlier_analysis.png)
+
+### Pair Plot
+
+![Pair plot](images/pairplot.png)
+
+### Residual Analysis
+
+![Residual analysis](images/residual_analysis.png)
+
+### Sales vs Advertising Channels
+
+![Sales vs advertising channels](images/scatter_sales_vs_channels.png)
+
 ## Project Structure
 
 ```text
