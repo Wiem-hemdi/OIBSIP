@@ -45,7 +45,7 @@ From this project directory, create a virtual environment and install the requir
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install pandas numpy matplotlib seaborn jupyter
+python -m pip install -r requirements.txt
 ```
 
 Start Jupyter:
@@ -54,7 +54,21 @@ Start Jupyter:
 jupyter notebook
 ```
 
-Open `noteook/Unemployment_Analysis.ipynb` and run the cells from top to bottom. The notebook reads the CSV using the relative path `../data/Unemployment_in_India.csv`.
+Open `notebook/Unemployment_Analysis.ipynb` and run the cells from top to bottom. The charts are saved in `images/`.
+
+## Charts
+
+![Average unemployment by calendar month](images/average_unemployment_by_month.png)
+
+![Unemployment over time in selected states](images/unemployment_by_state.png)
+
+![Top 10 states by average unemployment](images/top_10_unemployment_states.png)
+
+![Correlation between unemployment, employment, and labour participation](images/unemployment_correlation_heatmap.png)
+
+![Pre- and post-COVID unemployment comparison](images/pre_post_covid_comparison.png)
+
+![Monthly unemployment trend around the lockdown](images/monthly_unemployment_covid_timeline.png)
 
 ## Project structure
 
@@ -62,8 +76,10 @@ Open `noteook/Unemployment_Analysis.ipynb` and run the cells from top to bottom.
 DataScience-Task2-UnemploymentAnalysis/
 ├── data/
 │   └── Unemployment_in_India.csv
-├── noteook/
+├── images/
+├── notebook/
 │   └── Unemployment_Analysis.ipynb
+├── requirements.txt
 └── README.md
 ```
 
